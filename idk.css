@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img { display: block;}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.offscreen {
+  position: absolute;
+  left: -10000px;
+}
+
+body {
+  font-family: "Nurito", sans-serif;
+  min-height: 120vh;
+  background-image: url('masterbait.gif');
+  background-size: cover;
+  background-position: -10px;
+  background-repeat: repeat;
+}
+.daddies {
+  font-size: 250%;
+  color: #ffffff;
+  margin-left: 60px;
+  margin-top: 50px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #000000;
+  width: 220px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.peniz{
+  margin-left: 300px;
+  margin-top: -60px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+ .stuffinged{
+    transition: transform 0.5s ease;
+  }
+   .stuffinged:hover {
+    transform: scale(1.3); 
+  }
+.diddy{
+    text-align: center;
+    transition: transform 0.5s ease;
+} 
+.diddy:hover {
+    transform: scale(1.3); 
+  }
+.shrek{
+    text-align: center;
+    font-size: larger;
+    font-weight: 200;
+}
+.yoyo{
+    text-align: center;
+    font-size: larger;
+    font-weight: 200;
+}
+.smile{
+    margin-left: 650px;
+    margin-top: 70px;
+    transition: transform 0.5s ease;
+}
+.smile:hover {
+    transform: scale(2)
+}
+   
+
+.footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 400px;
+  }
+.footeryummy {
+    text-align: right;
+    padding: 0px;
+    margin-top: 0px;
+    position: fixed;
+  bottom: 0;
+  right: 0;
+  }

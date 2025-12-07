@@ -1,0 +1,269 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img { display: block;}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.offscreen {
+  position: absolute;
+  left: -10000px;
+}
+
+body {
+  font-family: "Nurito", sans-serif;
+  min-height: 120vh;
+  background-image: url('MORE.gif');
+  background-size: cover;
+  background-position: 50px 100px;
+}
+
+.hero {
+  border-bottom: 2px solid #000;
+  padding: 20px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+
+  background-color: rgb(251, 210, 156);
+  background-image: url('STUFFING.gif');
+  background-repeat: repeat;
+  background-size: cover;
+  
+}
+
+.h1 {
+  font-size: 300%;
+  color: wheat;
+  text-shadow: 2px 2px 5px #fa53c5;
+  font-style: italic;
+  
+}
+
+.profile-pic-figure {
+  width: 35%;
+}
+
+.profile-pic-figure img {
+  width: 50%;
+  height: auto;
+  min-width: 100px;
+  border: 10px double black;
+  border-radius: 50%;
+}
+
+.hello {
+  font-size: 200%;
+  color:rgb(255, 255, 255);
+  margin-left: 50px;
+  margin-top: 20px;
+  text-shadow: 2px 5px 5px purple;
+  font-style: oblique;
+}
+.mommy {
+  font-size: 250%;
+  color: #6106ff;
+  margin-left: 60px;
+  margin-top: 40px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #fa53c5;
+  width: 250px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.container{
+  display: none;
+}
+
+.button{
+  margin-left: 330px;
+  margin-top: -78px;
+   padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.aboutme{
+  color: white;
+  margin-left: 60px;
+  margin-top: 10px;
+  font-size: 200%;
+  text-shadow: 2px 2px red, -2px -2px blue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.button1{
+  margin-left: 390px;
+  margin-top: -78px;
+   padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.hobbies{
+  color: white;
+  margin-left: 60px;
+  margin-top: 10px;
+  font-size: 200%;
+  text-shadow: 2px 2px red, -2px -2px blue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.mommy2 {
+  font-size: 250%;
+  color: #06ffff;
+  margin-left: 60px;
+  margin-top: 40px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #0718ff;
+  width: 300px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.mommy3 {
+  font-size: 250%;
+  color: #16ff31;
+  margin-left: 60px;
+  margin-top: 40px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #f4fa53;
+  width: 340px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.button2{
+  margin-left: 420px;
+  margin-top: -78px;
+   padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.education{
+  color: white;
+  margin-left: 60px;
+  margin-top: 10px;
+  font-size: 200%;
+  text-shadow: 2px 2px red, -2px -2px blue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.mommy4 {
+  font-size: 250%;
+  color: #ff1e56;
+  margin-left: 60px;
+  margin-top: 40px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #fab753;
+  width: 340px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.button3{
+  margin-left: 420px;
+  margin-top: -78px;
+   padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.language{
+  color: white;
+  margin-left: 60px;
+  margin-top: 10px;
+  font-size: 200%;
+  text-shadow: 2px 2px red, -2px -2px blue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.mommy5 {
+  font-size: 250%;
+  color: #ffff11;
+  margin-left: 60px;
+  margin-top: 40px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #fa53cd;
+  width: 400px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.button4{
+  margin-left: 480px;
+  margin-top: -78px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.ach{
+  color: white;
+  margin-left: 60px;
+  margin-top: 10px;
+  font-size: 200%;
+  text-shadow: 2px 2px red, -2px -2px blue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.daddy {
+  font-size: 250%;
+  color: #ffffff;
+  margin-left: 60px;
+  margin-top: 40px;
+  text-shadow: 2px 5px 5px rgb(12, 0, 87);
+  font-style: oblique;
+  background-color: #000000;
+  width: 300px;
+  position: relative;
+  border-radius: 100px;
+  height: auto;
+}
+.peniz{
+  margin-left: 380px;
+  margin-top: -65px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 400px;
+  }
+  .footeryummy {
+    text-align: right;
+    padding: 0px;
+    margin-top: 0px;
+    position: fixed;
+  bottom: 0;
+  right: 0;
+  }
+  .hover-rotate {
+   
+    transition: transform 0.5s ease; 
+  }
+
+  .hover-rotate:hover {
+    transform: rotate(360deg); 
+  }
+  .stuffinged{
+    transition: transform 0.5s ease;
+  }
+   .stuffinged:hover {
+    transform: scale(1.3); 
+  }
+  
+
